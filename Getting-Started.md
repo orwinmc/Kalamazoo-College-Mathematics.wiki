@@ -6,3 +6,7 @@ Welcome to the repository for the Kalamazoo College Mathematics Website. In orde
 
 # List of Build Requirements
 - [x] `node.js` and `npm` (the Node Package Manager) installed
+
+# Helpful Resources
+- [Node.js Website](https://nodejs.org/en/)
+- [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
